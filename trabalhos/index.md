@@ -7,7 +7,6 @@ title: Introdução à Lógica de Programação em Python
 
 
 - [ALAN BARRETO GUIMARAES](apresentacao-tf), [especificação](especificacao), [código](codigo)
-
 - [ALEX ALBERTO SANTOS DE JESUS](apresentacao-tf), [especificação](especificacao), [código](codigo)
 - [ÁLVARO SANTOS DE SOUZA E SANTOS](apresentacao-tf), [especificação](especificacao), [código](codigo)
 - [ARIEL ANGELO SANTANA BRITO](apresentacao-tf), [especificação](especificacao), [código](codigo)
