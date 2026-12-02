@@ -41,13 +41,13 @@ pelo material original para este curso:
    - [Tuplas](04c-tuplas)
 - [Funções](05-funcoes)
 - [Matrizes](06-matrizes)
-- Dicionários
+- [Dicionários](07-dicionarios)
+- [Dicionários](https://docs.google.com/presentation/d/1nUkODdvlRfckESn8dOYoD-LUw8qMPGvX7H30NsnToos/edit)
 - Busca
 - [Ordenação](https://docs.google.com/presentation/d/1iLvHy1G085masAq-_qO2Ml4hMOSCcYEmruCf_gW2U_Y/edit)
 
 <!--
 - [Listas](https://docs.google.com/presentation/d/1CwoiceFgppt3yvQ5udZ4GjHmx9WY7ORTbUjNfC-asrs/edit)
-- [Dicionários](https://docs.google.com/presentation/d/1nUkODdvlRfckESn8dOYoD-LUw8qMPGvX7H30NsnToos/edit)
 - [Matrizes](https://docs.google.com/presentation/d/1uqPeYzrX8k_jQJSxAdn5zwnX4agrADUbwHzgZXJtbIo/edit)
 - [Busca binária](https://docs.google.com/presentation/d/1BEviB3aF6jBwchBOq7UxBt13fbA1NxWcFFUvUpPTZAo/edit)
 -->
