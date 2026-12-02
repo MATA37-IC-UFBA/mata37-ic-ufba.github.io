@@ -9,6 +9,9 @@ template: inverse
 
 # Dicionários
 
+{% include_relative footer.txt %}
+
+---
 
 ## Um dicionário é um mapeamento
 
@@ -20,6 +23,8 @@ que se chamam **chaves** e uma coleção de *valores*.
 Um dicionário representa um mapeamento de chaves a valores.
 
 ---
+
+## Criação
 
 A função **dict** cria um novo dicionário sem itens. 
 
@@ -33,29 +38,30 @@ As chaves '{}' representam um dicionário vazio.
 
 ## Adição de itens
 
->>> eng2sp['one'] = 'uno'
-
-- mapeia da chave ‘one’ ao valor ‘uno’. 
-
 ```python
+# mapeia da chave ‘one’ ao valor ‘uno’. 
+>>> eng2sp['one'] = 'uno'
+# mostra o dicionario (pares)
 >>> eng2sp
 {'one': 'uno'}
 ```
 
+---
 
 ## Criação de um dicionário com três itens
 
 ```python
 >>> eng2sp = {'one': 'uno', 'two': 'dos', 'three': 'tres'}
-```
 
-```x`python
 >>> eng2sp
 {'one': 'uno', 'three': 'tres', 'two': 'dos'}
 ```
 
 **A ordem dos pares chave-valor pode não ser a mesma**. 
 
+---
+
+## Consulta 
 
 - uso de chaves para procurar os valores correspondentes
 
@@ -73,6 +79,8 @@ A chave 'two' sempre mapeia ao valor 'dos'.
 KeyError: 'four'
 ```
 
+---
+
 ## Contagem de pares
 
 A função **len** devolve o número de pares chave-valor
@@ -81,6 +89,8 @@ A função **len** devolve o número de pares chave-valor
 >>> len(eng2sp)
 3
 ```
+
+---
 
 ## O operador 'in'
 
@@ -94,6 +104,8 @@ True
 >>> 'uno' in eng2sp
 False
 ```
+
+---
 
 ## 'values' seguido por 'in'
 
@@ -112,6 +124,7 @@ True
 
 ```python
 def histogram(s):
+# cria dicionario vazio
     d = dict()
     for c in s:
         if c not in d:
@@ -122,12 +135,9 @@ def histogram(s):
 ```
 - O nome da função é histogram, um termo estatístico para uma coleção de contadores (ou frequências).
 
-A primeira linha da função cria um dicionário vazio. 
-
-O loop for atravessa a string. 
-Se o caractere c não estiver no dicionário, 
-criamos um item com a chave c e o valor inicial 1 
-(pois já vimos esta letra uma vez). Se o c já estiver no dicionário, incrementamos d [c].
+- Se o caractere c não estiver no dicionário, 
+cria-se um item com a chave c e o valor inicial 1 
+- Se o c já estiver no dicionário, incrementa-se 'd[c]'.
 
 ```python
 >>> h = histogram('brontosaurus')
