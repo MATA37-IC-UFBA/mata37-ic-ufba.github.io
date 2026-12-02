@@ -9,6 +9,6 @@ features: []
 - Planejamento
 - [Aulas](./slides/)
 - [Jude](http://jude.dcc.ufba.br/)
-- [Trabalhos finais] (./trabalhos)
+- [Trabalhos finais](./trabalhos/)
 
 
